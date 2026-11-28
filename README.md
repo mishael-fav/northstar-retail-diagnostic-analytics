@@ -106,10 +106,9 @@ The weekly trend shows that Northstar Retail’s revenue deterioration was close
 
 This pattern is important because it helps narrow the diagnostic focus. If both desktop and mobile had declined at the same time, the issue might have pointed to a broader demand, pricing, or site-wide conversion problem. Instead, the device-specific deterioration suggests that the most likely business impact came from a mobile-side friction point introduced around mid-March. The release log shows that a **field-validation update was deployed on 14 March 2025**, only days before the decline became visible in the weekly data.
 
-![Weekly Mobile Checkout Trend](visuals/mobile_checkout_trend.png)
-
-**Interpretation:**  
 The timing and device concentration make mobile checkout the highest-priority investigation area. However, the evidence only establishes **temporal proximity**, not confirmed causation. The data show **when** the problem appeared and **where** it was concentrated, but not the exact technical mechanism responsible.
+
+![Weekly Mobile Checkout Trend](visuals/mobile_checkout_trend.png)
 
 **Business implication:**  
 Because mobile accounts for a substantial share of traffic and order activity, a sustained deterioration in mobile checkout completion would have a disproportionate effect on overall conversion, order volume and net revenue. This makes mobile checkout performance the most commercially material breakdown in the entire diagnostic analysis.
@@ -125,6 +124,8 @@ The analysis revealed that **purchase conversion was the dominant contributor to
 
 Increased website traffic contributed approximately **$131,418 in additional revenue**, while changes in discount amounts generated a further **$29,753 positive contribution**. However, these gains were insufficient to offset the conversion deterioration. Changes in gross AOV (−$7,604) and refunds (−$5,723) had comparatively smaller negative impacts, confirming that reduced purchase completion, rather than pricing or refund deductions, was the principal factor behind the revenue shortfall.
 
+The revenue decline was primarily driven by a deterioration in purchase conversion, which outweighed the financial benefits of increased traffic and reduced discount deductions. The findings indicate that generating additional visitors alone would not adequately address the revenue problem while checkout completion remained depressed.
+
 ![Revenue Driver Decomposition](visuals/revenue_driver_bridge.png)
 
 | Modelled driver | Contribution to Q2 revenue change |
@@ -135,8 +136,6 @@ Increased website traffic contributed approximately **$131,418 in additional rev
 | Discount amount | +$29,753 |
 | Refund amount | −$5,723 |
 | **Net movement** | **−$338,988** |
-
-**Interpretation:** The revenue decline was primarily driven by a deterioration in purchase conversion, which outweighed the financial benefits of increased traffic and reduced discount deductions. The findings indicate that generating additional visitors alone would not adequately address the revenue problem while checkout completion remained depressed.
 
 **Business Implication:** Increasing marketing expenditure without improving purchase conversion risks directing additional traffic into an underperforming checkout funnel. Improving conversion efficiency is therefore a more immediate priority than expanding customer acquisition.
 
@@ -152,9 +151,9 @@ However, the checkout completion analysis revealed a broader pattern. Mobile che
 
 This consistency is analytically important because it suggests that the problem may originate from a **shared mobile checkout process rather than an issue specific to one regional market**. Lagos's larger financial contribution does not necessarily mean that its checkout system performed worse; its higher revenue exposure may reflect differences in transaction volumes or customer activity. Additional regional transaction analysis would be required to establish the precise explanation.
 
-![Regional Mobile Revenue Losses](visuals/regional_revenue_losses.png)
+Although Lagos experienced the largest absolute mobile revenue loss, the deterioration in checkout completion was widespread across all three regions. This pattern supports investigating common mobile checkout functionality rather than assuming the issue originated from Lagos-specific operations.
 
-**Interpretation:** Although Lagos experienced the largest absolute mobile revenue loss, the deterioration in checkout completion was widespread across all three regions. This pattern supports investigating common mobile checkout functionality rather than assuming the issue originated from Lagos-specific operations.
+![Regional Mobile Revenue Losses](visuals/regional_revenue_losses.png)
 
 **Business Implication:** The cross-regional decline suggests that the mobile checkout issue has broader business implications. Focusing corrective efforts exclusively on Lagos could leave similar conversion problems unresolved in Abuja and Port Harcourt. Nevertheless, Lagos should receive greater attention when prioritising financial exposure because it accounts for nearly half of the estimated regional mobile revenue losses.
 
@@ -170,9 +169,9 @@ Further channel-level analysis revealed that **Paid Social experienced particula
 
 The timing of this decline is particularly relevant when considered alongside the mobile checkout investigation. Paid marketing efficiency weakened during the period when mobile checkout completion deteriorated substantially. Since the checkout decline was also observed across non-paid acquisition channels, the evidence suggests that **marketing inefficiency compounded the broader conversion problem rather than independently explaining its origin**. However, further analysis would be necessary to quantify precisely how much of the paid-channel deterioration resulted from checkout friction versus changes in traffic quality or campaign performance.
 
-![Paid Marketing Efficiency](visuals/paid_marketing_roas.png)
+Paid marketing expenditure increased substantially despite declining attributed revenue, resulting in weaker advertising efficiency. Paid Social experienced the most significant quarter-over-quarter ROAS deterioration, suggesting that additional advertising investment was producing progressively lower revenue returns. However, the available evidence does not establish that marketing strategy or traffic quality was the primary cause of the decline.
 
-**Interpretation:** Paid marketing expenditure increased substantially despite declining attributed revenue, resulting in weaker advertising efficiency. Paid Social experienced the most significant quarter-over-quarter ROAS deterioration, suggesting that additional advertising investment was producing progressively lower revenue returns. However, the available evidence does not establish that marketing strategy or traffic quality was the primary cause of the decline.
+![Paid Marketing Efficiency](visuals/paid_marketing_roas.png)
 
 **Business Implication:** Scaling advertising expenditure while purchase conversion is deteriorating risks increasing customer acquisition costs without generating proportional revenue growth. The sharp decline in Paid Social ROAS is particularly concerning because additional campaign expenditure may be directing more visitors into an underperforming mobile checkout process. Marketing performance should therefore be evaluated alongside checkout completion rather than in isolation.
 
@@ -188,9 +187,9 @@ This finding is particularly relevant because the overall revenue investigation 
 
 The concentration of higher refund activity within Fashion provides a basis for further investigation into product-level and customer-related return patterns. Potential areas of investigation include inaccurate product descriptions, sizing inconsistencies, differences between advertised and received products, and product quality concerns. However, the available category-level results do not establish which of these factors contributed to the increase.
 
-![Refund Rate by Category](visuals/refund_analysis.png)
+Refund deterioration was concentrated within Fashion, which experienced a substantial increase in its refund rate while Electronics and Home & Living remained relatively stable. Although this represents a distinct operational concern, the financial decomposition indicates that refunds were secondary to conversion deterioration in explaining the overall revenue decline.
 
-**Interpretation:** Refund deterioration was concentrated within Fashion, which experienced a substantial increase in its refund rate while Electronics and Home & Living remained relatively stable. Although this represents a distinct operational concern, the financial decomposition indicates that refunds were secondary to conversion deterioration in explaining the overall revenue decline.
+![Refund Rate by Category](visuals/refund_analysis.png)
 
 **Business Implication:** The elevated Fashion refund rate may create additional pressure through refund deductions, reverse-logistics expenses, inventory handling, and potential customer dissatisfaction. Leaving the issue uninvestigated could result in continued avoidable operational costs, even if checkout conversion improves. Management should therefore treat Fashion refunds as a separate operational improvement priority rather than confusing them with the primary driver of the revenue decline.
 
@@ -256,14 +255,6 @@ The analysis identifies where the checkout process deteriorated but does not est
 **3. Limited Visibility into Refund Drivers**
 
 The category-level analysis establishes that Fashion experienced a substantial increase in its refund rate, but it does not independently identify why customers returned their purchases. Without sufficiently detailed return-reason records, SKU-level investigations, product quality information, and customer feedback, the specific operational factors responsible cannot be established.
-
-**4. Revenue Decomposition Is Model-Based**
-
-The revenue driver bridge estimates the financial contribution of traffic, conversion, average order value, discounts, and refunds to the observed year-over-year revenue change. These contributions follow the workbook's decomposition methodology and should be interpreted as modelled financial attribution rather than experimentally established causal effects. The analysis therefore identifies the dominant sources of revenue deterioration without proving that each driver independently caused the observed financial outcome.
-
-**5. Marketing Attribution Limitations**
-
-The paid marketing analysis evaluates expenditure, attributed net revenue, and ROAS across the available reporting periods. However, attributed revenue does not necessarily represent incremental revenue generated exclusively by advertising. Without additional attribution validation, customer acquisition analysis, or controlled marketing experiments, the independent contribution of paid campaigns to overall revenue performance cannot be established.
 
 ### 8.2 Areas for Further Investigation
 
