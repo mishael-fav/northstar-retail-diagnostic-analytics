@@ -286,7 +286,7 @@ These additional investigations would allow management to move from identifying 
 |---|---|
 | [Excel analytical workbook](workbook/Northstar_Retail_Diagnostic_Analytics.xlsx) | PivotTables, validation, source data, decompositions and dashboards |
 | [Executive presentation (PDF)](report/Northstar_Retail_Diagnostic_Analytics_Presentation.pdf) | Seven-page decision-oriented overview |
-| [Dashboard preview](visuals/Executive_Dashboard.png) | High-level executive dashboard |
+| [Dashboard preview](visuals/Executive_Dashboard.pdf) | High-level executive dashboard |
 | [Case brief](data/case_brief.md) | Business context, stakeholder request, analytical scope and KPIs |
 
 **Note on reproducibility:** Open the workbook in Microsoft Excel to inspect PivotTables, formula-backed calculations, visualisations and source tables. The README explains the business logic and principal analytical decisions; it is not a substitute for the underlying workbook.
